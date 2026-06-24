@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="xyz.playedu.exam.mapper.ExamRecordMapper">
+    <resultMap id="BaseResultMap" type="xyz.playedu.exam.domain.ExamRecord">
+        <id property="id" column="id" jdbcType="INTEGER"/>
+        <result property="userId" column="user_id" jdbcType="INTEGER"/>
+        <result property="examId" column="exam_id" jdbcType="INTEGER"/>
+        <result property="score" column="score" jdbcType="INTEGER"/>
+        <result property="isPassed" column="is_passed" jdbcType="INTEGER"/>
+        <result property="attempt" column="attempt" jdbcType="INTEGER"/>
+        <result property="answers" column="answers" jdbcType="VARCHAR"/>
+        <result property="startedAt" column="started_at" jdbcType="TIMESTAMP"/>
+        <result property="finishedAt" column="finished_at" jdbcType="TIMESTAMP"/>
+        <result property="createdAt" column="created_at" jdbcType="TIMESTAMP"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        id,user_id,exam_id,score,is_passed,attempt,answers,started_at,finished_at,created_at
+    </sql>
+</mapper>

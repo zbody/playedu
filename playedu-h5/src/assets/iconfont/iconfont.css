@@ -1,0 +1,312 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 3943555 */
+  src: url('iconfont.eot?t=1747806525833'); /* IE9 */
+  src: url('iconfont.eot?t=1747806525833#iefix') format('embedded-opentype'), /* IE6-IE8 */
+       url('data:application/x-font-woff2;charset=utf-8;base64,d09GMgABAAAAACoAAAsAAAAAUOwAACmtAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHFQGYACKbgqBhDDrKQE2AiQDgiwLgRgABCAFhGcHhjIbCUNVRoaNAwDN3uMjKkZ52f+fDuQRYznzvtKQG0/LQZzZsIJ00uk84Wi53I0VXGmkR6K37mYL0pspfKlyq6UMJN3qQzks+8b/lEDhrn+C8MVq/xZNvR5KCU/oH/Uyk//XqvYAMQeo3KtAFZXgBMAAv83+CQYSrSigRCkIKG0hUtpYyDanYqFOp7hZgc7ddNPZC1fN9l2FC1cXTlepC5f579bO9+qsEbk6Q7miYjCQBjaQVpoKhL0liZPltlb/SLt/mnd/0qgR2KJmi0A6NiWkF8n6vYF51jhZNx9Lrb2zwwSUGOja4/EsAjTWdvImDh4KPUCBDFvD0XpNkPx37xHCrlljNtty9khVK0B4IHU20Y/GfwQs6qymRMOcYSmOt8Ij7TpbhtaR/JJdggCuye9bix4AfC2icFTFE51ZZBPPGDf/Os1VDlyBnAJNjG9vR9z2/78U+JLtRFJIdojkI/+gFTQH+I59BQZB7p59KMUHdgFh7uvUW9uNd1rGruPd1mFeqstkTTgf/iBlrGKrOoy5/kNbw55n5hVHhGzdODO9/nwEA0RThlpIg0YtOhA/ou+EUWRjcdoN3JrNiKGD+xK5CmEJRkOkN6RdaNeabgKQJTIGrPJ/b95QzkSCECjOUW0GNRzAuRfAC6c276B3mS+vBQwWIAAUKBGziHlOTj1Eg1wJlGhcynLI6m0x8MJ5z4vKnhLvP8aDBjSkEY1pQlOaEVCfOtSlHjWoSS1qU51qVKUK5dASn758+/Hr3Zu6mqqXu4enq5uzi5Ojg72tnY21laWFuZmBoZGxiam+nq6OlramhoqykqIsiQJDxYjTOAPD/yD/L8CFH4HwMwh+BcPvEPgTCn/DFHluHMAoEfAVKdBECTTRAk2Mk1w3C5yAmwNOwM0DJ+AWAHyS6BRXtwSc0uCWAXyQAk+kwjNp8EI6vJIBb2TCO1nwSDY8kAMz5MI0eTBFPtxTADcUwi1FcEcxXFEC15TCBWVwSTmcUwFnVMIpVXBCNRxRA8fUwiF1cEA97NMAezTCLk2wQzNs0wKrtII1WsM6bWCDtrBJO9iiPazQAZbpCEt0gkU6wzxdYIGuMEc3mKU7TNIDJugJ4/SCMXrDCH1gmL4woJ+lS3X99+Z8D/Ui1gYR299OZvDHVTqnkmzLrichsm/t0lylwFWmkVeu6LmKsDkJviJe5hMhB6mN0FF7IoXqZ7KVnkxUlqMSLDovnkp2xIDMOW5hLq+4w+miAKRALAMYVZQDJjC3I7L5fSDWaqNEFkPRmpwsE8qpO2Mb2IEZBRmC81SRWlYQvkl63oEmGFmdlCKVTqWAc3aWrdllBbRxkd8xDoCr3IwntSpDEsi6ivKJVVbxuF8uxTLxRoK4vCWoLOAboeSIQsRcQbyWy6fQhmlfd7yz5x0DqnS8klPaOUxbsArF17mU1JX9nGRWcjX6nHE600Loi/vVvFVM51YiyPl8F+wuxTPuKEAWktkxXj6VLFNQxnLn/D6Z5jWVFYntGIHHCJJXZxVx4m1AHB+zDjq1hqOpopK+1qilujRvdvBaaFqMYGV4zfI8Tgo6BT0IHFa0s5Lh2GVW9FtE4osggXVxDMOap8rzzaNb/H8RyEmC05Raq3H8TSi1WrFO1lSqiss+UoqFJOEfI9s4CPTu6p4ES482TXGf3X64iCM5f+3NvQ+h8vfXh/SXlPL3RsBQCSmKHSXBME0lw7NM+nEcJ0qpVPMgsUVcAuJCtbyqj4riZFyTVrp4bRRYd+cFinhqdjzmyrH/isTgEDYoZAMR6/Ss7sPcu9GPTjWdSGrprD59MMxcM/I0dGool5BPLQFFvaXMQ==') format('woff2'),
+       url('iconfont.woff?t=1747806525833') format('woff'),
+       url('iconfont.ttf?t=1747806525833') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-xuke:before {
+  content: "\e780";
+}
+
+.icon-zhuangxiu:before {
+  content: "\e77f";
+}
+
+.icon-jifen:before {
+  content: "\e77e";
+}
+
+.icon-icon-password1:before {
+  content: "\e77d";
+}
+
+.icon-a-icon-logout:before {
+  content: "\e73e";
+}
+
+.icon-space:before {
+  content: "\e77c";
+}
+
+.icon-Excel:before {
+  content: "\e77b";
+}
+
+.icon-IMG:before {
+  content: "\e77a";
+}
+
+.icon-unkown:before {
+  content: "\e779";
+}
+
+.icon-icon-shouye:before {
+  content: "\e755";
+}
+
+.icon-icon-wode:before {
+  content: "\e754";
+}
+
+.icon-icon-xuexi:before {
+  content: "\e753";
+}
+
+.icon-menu:before {
+  content: "\e778";
+}
+
+.icon-search:before {
+  content: "\e777";
+}
+
+.icon-kaoshi:before {
+  content: "\e775";
+}
+
+.icon-kaoshi-h:before {
+  content: "\e776";
+}
+
+.icon-upload:before {
+  content: "\e774";
+}
+
+.icon-refresh:before {
+  content: "\e773";
+}
+
+.icon-time:before {
+  content: "\e772";
+}
+
+.icon-certificate:before {
+  content: "\e771";
+}
+
+.icon-wode-h:before {
+  content: "\e76b";
+}
+
+.icon-renwu-n:before {
+  content: "\e76c";
+}
+
+.icon-shouye-n:before {
+  content: "\e76d";
+}
+
+.icon-wode-n:before {
+  content: "\e76e";
+}
+
+.icon-xuexi-h:before {
+  content: "\e76f";
+}
+
+.icon-renwu-h:before {
+  content: "\e770";
+}
+
+.icon-lock2:before {
+  content: "\e76a";
+}
+
+.icon-certification:before {
+  content: "\e769";
+}
+
+.icon-lesson:before {
+  content: "\e768";
+}
+
+.icon-a-answerpaper:before {
+  content: "\e767";
+}
+
+.icon-icon-toggle:before {
+  content: "\e766";
+}
+
+.icon-tips:before {
+  content: "\e765";
+}
+
+.icon-setting:before {
+  content: "\e764";
+}
+
+.icon-zhengque:before {
+  content: "\e762";
+}
+
+.icon-cuowu:before {
+  content: "\e763";
+}
+
+.icon-exam:before {
+  content: "\e761";
+}
+
+.icon-zip:before {
+  content: "\e760";
+}
+
+.icon-tianjiasucai:before {
+  content: "\e75f";
+}
+
+.icon-photo:before {
+  content: "\e75e";
+}
+
+.icon-audio:before {
+  content: "\e75c";
+}
+
+.icon-video:before {
+  content: "\e75d";
+}
+
+.icon-zoomout:before {
+  content: "\e75a";
+}
+
+.icon-zoomin:before {
+  content: "\e75b";
+}
+
+.icon-pdf:before {
+  content: "\e757";
+}
+
+.icon-word:before {
+  content: "\e758";
+}
+
+.icon-ppt:before {
+  content: "\e759";
+}
+
+.icon-playedu:before {
+  content: "\e756";
+}
+
+.icon-icon-xiala:before {
+  content: "\e752";
+}
+
+.icon-close:before {
+  content: "\e751";
+}
+
+.icon-fullscreen:before {
+  content: "\e74b";
+}
+
+.icon-speed:before {
+  content: "\e74c";
+}
+
+.icon-mute:before {
+  content: "\e74d";
+}
+
+.icon-play:before {
+  content: "\e74e";
+}
+
+.icon-pause:before {
+  content: "\e74f";
+}
+
+.icon-unmute:before {
+  content: "\e750";
+}
+
+.icon-icon-tips:before {
+  content: "\e74a";
+}
+
+.icon-icon-fold:before {
+  content: "\e749";
+}
+
+.icon-icon-12:before {
+  content: "\e748";
+}
+
+.icon-waterprint:before {
+  content: "\e747";
+}
+
+.icon-adduser:before {
+  content: "\e743";
+}
+
+.icon-upvideo:before {
+  content: "\e744";
+}
+
+.icon-onlinelesson:before {
+  content: "\e745";
+}
+
+.icon-department:before {
+  content: "\e746";
+}
+
+.icon-icon-drag:before {
+  content: "\e740";
+}
+
+.icon-icon-edit:before {
+  content: "\e741";
+}
+
+.icon-icon-delete:before {
+  content: "\e742";
+}
+
+.icon-icon-video:before {
+  content: "\e73f";
+}
+
+.icon-icon-home:before {
+  content: "\e737";
+}
+
+.icon-icon-category:before {
+  content: "\e738";
+}
+
+.icon-icon-file:before {
+  content: "\e739";
+}
+
+.icon-icon-study:before {
+  content: "\e73a";
+}
+
+.icon-icon-user:before {
+  content: "\e73b";
+}
+
+.icon-icon-setting:before {
+  content: "\e73c";
+}
+
+.icon-icon-password:before {
+  content: "\e73d";
+}
