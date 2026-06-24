@@ -17,6 +17,14 @@ cd playedu && docker compose up -d
 - H5 手机端：`http://localhost:9801`
 - API：`http://localhost:9700`
 
+## 新增功能
+
+- **题库管理** — 支持六大题型，批量导入导出试题
+- **试卷管理** — 手动组卷、随机组卷
+- **成绩管理** — 考试记录查询与导出
+- **补考管理** — 补考配置与记录跟踪
+- **导入导出** — 试题、学员等数据的批量导入导出
+
 ## 技术栈
 
 - **后端**：Java 17 + Spring Boot 3.3 + MyBatis-Plus + MySQL + Sa-Token + MinIO
